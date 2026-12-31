@@ -9,6 +9,10 @@
 	function initTabber( tabber, count ) {
 		var tabPanels = tabber.querySelectorAll( ':scope > .tabber__section > .tabber__panel' );
 
+		if ( !tabPanels.length ) {
+			return;
+		}
+
 		var config = require( './config.json' ),
 			container = document.createElement( 'header' ),
 			tabList = document.createElement( 'nav' ),
